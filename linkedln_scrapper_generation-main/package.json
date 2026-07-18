@@ -1,0 +1,20 @@
+{
+  "name": "linkesln_scrapper",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "setup-auth": "node script/capture_auth.js",
+    "scrape": "node script/linkedin_post_scraper.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "fs": "^0.0.1-security",
+    "playwright": "^1.54.1",
+    "xlsx": "^0.18.5"
+  }
+}
